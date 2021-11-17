@@ -1,1 +1,0 @@
-# Kamryn Journal

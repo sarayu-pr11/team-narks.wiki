@@ -1,1 +1,0 @@
-# Kamryn's Journal

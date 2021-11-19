@@ -1,1 +1,0 @@
-___ hu um ciik

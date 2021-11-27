@@ -4,3 +4,5 @@ Basic Ideas brainstorming:
 * Study tips/hall website? -- word of the day, relaxing studying music (random generator), tips, good breakfasts to eat on days of tests, etc.
 
 Created journals + about me pages
+
+- Added read me + policies during Turkey Break

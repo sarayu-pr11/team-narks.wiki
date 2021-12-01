@@ -7,4 +7,7 @@ Policies:
 * Each Scrum Member should make sure they complete and commit all work so that Scrum Master can add issues
 * It is each Scrum Member's responsibility to move their own issues on the board to certain columns - Scrum master just creates and facilitates
 * Any questions about issues/read me/scrum board, ask Scrum Master
+* API's must be completed by Next wednesday so we have time to check and make sure everything is running
+* IMPORTANT!! if issue you committed has bugs, needs enhancment, etc. use the tags and colors Git provides to label accordingly
+* 
  

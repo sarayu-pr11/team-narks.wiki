@@ -1,0 +1,3 @@
+- 11/29 Ordered Raspberry Pi
+- VNC viewer
+- 

@@ -6,5 +6,6 @@ Deployment Plan
 - install and use terminal to test Gunicorn in browser - now the virtual environment is ready
 - create Gunicorn and Nginx configuration files to run Web Application as a service - validate these files to enable permanent services
 - visit freenom.com to register public IP address to a domain
+- use certbot to ensure Web Application is secure
 
 Frequency: Any updates to the deployed website will need to be committed using the terminal.

@@ -10,3 +10,5 @@ Deployment Plan
 
 Frequency: Any updates/commits to the deployed website will need to be added using the terminal.
 
+-- also add to plan:: 
+- how often update website, who does deployment by what, all commits need to be done and pushed to website

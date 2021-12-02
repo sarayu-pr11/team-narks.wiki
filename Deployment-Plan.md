@@ -8,4 +8,4 @@ Deployment Plan
 - visit freenom.com to register public IP address to a domain
 - use certbot to ensure Web Application is secure
 
-Frequency: Any updates to the deployed website will need to be committed using the terminal.
+Frequency: Any updates/commits to the deployed website will need to be added using the terminal.

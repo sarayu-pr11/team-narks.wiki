@@ -13,9 +13,13 @@
     - Ex: light/dark mode
 - Stores variable in browser
 
-- I downloaded
+- I downloaded 
 
-theme wireframe: [Here](https://www.figma.com/file/KCFc2evNde191ffmnJlwK0/Theme-Ideas?node-id=0%3A1)
+wireframe:
+![](https://drive.google.com/file/d/1GTxTbI4AjVMjeo8bX-RcqmBtKMV8Xr3-/view?usp=sharing)
+
+
+
 
 **Brain-write:**
 Themes:

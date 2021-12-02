@@ -1,3 +1,11 @@
-- 11/29 Ordered Raspberry Pi
-- VNC viewer
-- 
+Deployment Plan
+- Hardware: Ordered CanaKit Raspberry Pi 4 for the deployment process
+- download VNC viewer so you can access the Raspberry Pi anywhere
+- use terminal to set up Github environment on deployment host - make sure clone and cd name match repository
+- verify virtual environment and set up PIP packages to run the Web Application - needs requirements.txt
+- install and use terminal to test Gunicorn in browser - now the virtual environment is ready
+- create Gunicorn and Nginx configuration files to run Web Application as a service - validate these files to enable permanent services
+- visit freenom.com to register public IP address to a domain
+
+Frequency
+Any updates to the deployed website will need to be committed using the terminal.

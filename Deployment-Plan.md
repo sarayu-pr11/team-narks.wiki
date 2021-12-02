@@ -7,5 +7,4 @@ Deployment Plan
 - create Gunicorn and Nginx configuration files to run Web Application as a service - validate these files to enable permanent services
 - visit freenom.com to register public IP address to a domain
 
-Frequency
-Any updates to the deployed website will need to be committed using the terminal.
+Frequency: Any updates to the deployed website will need to be committed using the terminal.

@@ -13,13 +13,11 @@
     - Ex: light/dark mode
 - Stores variable in browser
 
-- I downloaded 
+What I did:
+- I downloaded Bootstrap
+- Designed basic home page with theme
 
 wireframe:
-![](https://drive.google.com/file/d/1GTxTbI4AjVMjeo8bX-RcqmBtKMV8Xr3-/view?usp=sharing)
-
-
-
 
 **Brain-write:**
 Themes:

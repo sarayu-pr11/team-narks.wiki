@@ -18,6 +18,7 @@ What I did:
 - Designed basic home page with theme
 
 wireframe:
+![](file:///Users/nataliebeckwith/Desktop/Screen%20Shot%202021-12-02%20at%2012.12.38%20PM.png)
 
 **Brain-write:**
 Themes:

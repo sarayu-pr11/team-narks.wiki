@@ -9,3 +9,4 @@ Deployment Plan
 - use certbot to ensure Web Application is secure
 
 Frequency: Any updates/commits to the deployed website will need to be added using the terminal.
+

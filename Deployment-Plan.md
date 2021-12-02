@@ -8,7 +8,8 @@ Deployment Plan
 - visit freenom.com to register public IP address to a domain
 - use certbot to ensure Web Application is secure
 
-Frequency: Any updates/commits to the deployed website will need to be added using the terminal.
-
--- also add to plan:: 
-- how often update website, who does deployment by what, all commits need to be done and pushed to website
+Frequency 
+- Any updates/commits to the deployed website will need to be added using the terminal
+- Website should be updated at least once a week, but twice a week is ideal
+- All commits should be done and pushed to the website at least 2 days prior
+- Scrum Master will take over role if Deployment Manager is absent 

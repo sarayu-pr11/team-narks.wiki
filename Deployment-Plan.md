@@ -11,5 +11,5 @@ Deployment Plan
 Frequency 
 - Any updates/commits to the deployed website will need to be added using the terminal
 - Website should be updated at least once a week, but twice a week is ideal
-- All commits should be done and pushed to the website at least 2 days prior
+- All commits should be done and pushed to the website at least 2 days prior to deadline
 - Scrum Master will take over role if Deployment Manager is absent 

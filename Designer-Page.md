@@ -18,7 +18,7 @@ What I did:
 - Designed basic home page with theme
 
 wireframe:
-![](https://drive.google.com/file/d/1GTxTbI4AjVMjeo8bX-RcqmBtKMV8Xr3-/view?usp=sharing)
+https://www.figma.com/file/KCFc2evNde191ffmnJlwK0/Theme-Ideas?node-id=0%3A1
 
 **Brain-write:**
 Themes:

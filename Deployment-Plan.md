@@ -8,8 +8,9 @@ Deployment Plan
 - visit freenom.com to register public IP address to a domain
 - use certbot to ensure Web Application is secure
 
-Frequency 
+Frequency/Release Day Policies 
 - Any updates/commits to the deployed website will need to be added using the terminal
 - Website should be updated at least once a week, but twice a week is ideal
 - All commits should be done and pushed to the website the evening before the deadline 
 - Backup Deployment Managers in order: Riya, Sarayu, Natalie, Abigail
+- Order of commits to deployed website: Kamryn, Riya, Sarayu, Natalie, Abigail

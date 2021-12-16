@@ -14,7 +14,7 @@ Frequency/Release Day Policies
 - All commits should be done and pushed to the website the evening before the deadline 
 - Backup Deployment Managers in order: Riya, Sarayu, Natalie, Abigail
 - Order of commits to deployed website: Kamryn, Riya, Sarayu, Natalie, Abigail
-- In order to update, open a new terminal in VNC viewer and cd to github repo. Then, use the command "git pull" to get the latest changes on the deployed website.
+- In order to update, open a new terminal in VNC viewer and cd to github repo, "team-narks". Then, use the command "git pull" to get the latest changes on the deployed website.
 
 NGINX configuration file 
 server{

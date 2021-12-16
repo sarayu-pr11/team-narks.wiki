@@ -34,6 +34,7 @@ server{
 }
 
 Service file
+
 [Unit]
 Description=Gunicorn instance to serve homesite web project
 After=network.target

@@ -14,3 +14,5 @@ Frequency/Release Day Policies
 - All commits should be done and pushed to the website the evening before the deadline 
 - Backup Deployment Managers in order: Riya, Sarayu, Natalie, Abigail
 - Order of commits to deployed website: Kamryn, Riya, Sarayu, Natalie, Abigail
+
+Domain: https://studycalm.ddns.net:5000

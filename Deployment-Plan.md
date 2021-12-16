@@ -44,7 +44,6 @@ Group=www-data
 WorkingDirectory=/home/pi/team-narks
 Environment="PATH=/home/pi/team-narks/studyhall/bin"
 ExecStart=/home/pi/team-narks/studyhall/bin/gunicorn --workers 3 --bind unix:studyhall.sock -m 007 main>
-
 [Install]
 WantedBy=multi-user.target
 

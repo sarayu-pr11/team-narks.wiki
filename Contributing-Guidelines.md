@@ -9,4 +9,20 @@ This is the official page for guidelines regarding pushing, pulling, and merging
 7. When adding files to webpages (.png, .jpg, etc.), make sure the file is present in repository by adding it to /static/assets so that everyone has access to the file. 
 8. Once the branches are created, requests to add code to the main repo will be necessary.                  
 
+
+Branching Procedure
+We will branch the github when our commits become more complex:
+To branch our repository, follow these instructions
+https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/managing-branches 
+
+1. Click Current Branch
+2. Click New Branch 
+3. Under name type the name of the new branch
+4. use the drop-down menu to choose a base branch for your new branch
+5. click create branch
+
+
+
+
+
 By following these guidelines, you will contribute to a efficient workspace and stress-free repository! -Team NARKS                           

@@ -4,6 +4,6 @@
 - The select two answer choices questions need to be reviewed as well
 
 Timeline:
-- Go over Trimester 1 and 2 AP Exam practice again by Jan 17th
+- Go over Trimester 1 and 2 AP Exam practice again by Jan 23rd
 - Go over quiz corrections by Jan 29th
 - Be prepared for proctored AP MCQ Exam in February 

@@ -23,3 +23,24 @@ CRUD: Create Read Update Delete; mainly used for databases
 Ex. crud in our project
 
 Sort, Search-Linear/Binary: Sorting is used in python lists when a specific item is required; Linear search goes in order from the first to the last index when searching while Binary searching starts in the center and moves outward
+
+Metadata: a set of data that describes and gives information about other data.
+
+Blueprints:  high-level plan or outline used in the development of software.
+Data, Data Abstraction:
+Data:  Any information that is processed/ stored in a computer. Examples: text documents, images, audio clips, software programs, etc.
+Data Abstraction: a simplified representation of data so it makes it easier to read and understand
+
+Lossless/Lossy Compression:
+Lossless:  class of data compression algorithms that allows the original data to be perfectly reconstructed from the compressed data. Lossless compression methods are reversible.
+Lossy:  method of data compression in which the size of the file is reduced by eliminating data in the file.
+
+Function: self contained" modules of code that accomplish a specific task. 
+
+OOP - Object Oriented Programming
+
+Class - A class is a blueprint that defines the variables and the methods common to all objects of a certain kind.
+
+Attribute - changeable property or characteristic of some component of a program that can be set to different values.
+
+Object- instance of a class

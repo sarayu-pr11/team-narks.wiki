@@ -5,7 +5,7 @@
 * Data: information to be moved or processed
     * Data abstraction: separates external interface and internal data handling
 * Lossless/lossy compression: decompresses data to its original form without any loss/reduces file size by eliminating data
-* [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43) data that provides information about other data
+* [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43): data that provides information about other data
 * Computer Network: interconnected devices that can share and exchange data with each other
     * Parallel/distributed computing: simultaneous use of processors to execute separate computational problems/links multiple computer servers over a network
 * Protocol: procedures for transmitting data between multiple devices
@@ -32,6 +32,6 @@
     * Attribute: property or characteristic of an object
     * Method: procedure associated with a class, like a function
     * Object: element or abstract data type in a class
-* CRUD: basic operations that can be performed in databases, important for interacting with a database
+* [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud.html): basic operations that can be performed in databases, important for interacting with a database
 * Sort: arranges items from a list into order
     * linear/binary search: starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found

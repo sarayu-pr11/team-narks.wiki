@@ -12,7 +12,7 @@
     * TCP/IP: responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to
     * HTTP: fetches resources such as HTML documents
     * GET: method that retrieves and requests data from a server
-    * POST: method that sends data to the server
+    * [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85): method that sends data to the server
 * Libraries: collection of resources used by computer programs
     * Dependencies: pieces of software that rely on others in order to function
     * [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5): transfers code from a file into another program

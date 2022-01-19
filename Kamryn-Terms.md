@@ -28,10 +28,10 @@
     * [Procedures/functions](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/reminders.html#L47): segments of code that performs a specific task/performs a task and returns value(s)
     * Procedural abstraction:
 * OOP: computer program that organizes software around objects over functions
-    * Class: code template for creating an object, defines variables and methods
+    * [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19): code template for creating an object, defines variables and methods
     * Attribute: property or characteristic of an object
     * Method: procedure associated with a class, like a function
     * Object: element or abstract data type in a class
-* [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud.html): basic operations that can be performed in databases, important for interacting with a database
+* [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form): basic operations that can be performed in databases, important for interacting with a database
 * Sort: arranges items from a list into order
     * linear/binary search: starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found

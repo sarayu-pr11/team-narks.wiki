@@ -15,6 +15,9 @@ Frequency/Release Day Policies
 - Backup Deployment Managers in order: Riya, Sarayu, Natalie, Abigail
 - Order of commits to deployed website: Kamryn, Riya, Sarayu, Natalie, Abigail
 - In order to update, open a new terminal in VNC viewer and cd to github repo, "team-narks". Then, use the command "git pull" to get the latest changes on the deployed website.
+- team-narks$ source homesite/bin/activate
+- pip install -r requirements.txt
+- sudo systemctl restart homesite.service
 
 NGINX configuration file 
 server{

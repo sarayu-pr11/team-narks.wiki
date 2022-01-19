@@ -3,7 +3,7 @@
     * Nibble: 4 bits
     * Byte: 8 bits
 * Data: information to be moved or processed
-    * Data abstraction: separates external interface and internal data handling
+    * [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59): separates external interface and internal data handling
 * Lossless/lossy compression: decompresses data to its original form without any loss/reduces file size by eliminating data
 * [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43): data that provides information about other data
 * Computer Network: interconnected devices that can share and exchange data with each other
@@ -29,7 +29,7 @@
     * Procedural abstraction:
 * OOP: computer program that organizes software around objects over functions
     * [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19): code template for creating an object, defines variables and methods
-    * Attribute: property or characteristic of an object
+    * [Attribute](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/tips.html#L34): property or characteristic of an object
     * Method: procedure associated with a class, like a function
     * Object: element or abstract data type in a class
 * [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form): basic operations that can be performed in databases, important for interacting with a database

@@ -15,7 +15,7 @@
     * POST: method that sends data to the server
 * Libraries: collection of resources used by computer programs
     * Dependencies: pieces of software that rely on others in order to function
-    * Import: transfers code from a file into another program
+    * [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5): transfers code from a file into another program
 * Web API: framework to create HTTP based services for a web browser
     * REST: api that follows the constraints of REST style and allows interactions with restful web services
     * FETCH: api that allows you to make HTTP requests to servers from web browsers

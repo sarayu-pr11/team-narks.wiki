@@ -18,3 +18,8 @@ Protocol, TCP/IP, HTTP, GET, POST: a set of rules or procedures for transmitting
 Library, Dependencies, Import: Libraries in programming languages are collections of prewritten code that users can use to optimize tasks; a dependency in programming is an essential functionality that's essential for a different part of the code to work; an import is when one module gains access to the code in another module by the process of importing it
  
 Ex. APIs, import modules in python, any python file
+
+CRUD: Create Read Update Delete; mainly used for databases
+Ex. crud in our project
+
+Sort, Search-Linear/Binary: Sorting is used in python lists when a specific item is required; Linear search goes in order from the first to the last index when searching while Binary searching starts in the center and moves outward

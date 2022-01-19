@@ -3,7 +3,7 @@
     * Nibble: 4 bits
     * Byte: 8 bits
 * Data: information to be moved or processed
-    * [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59): separates external interface and internal data handling
+    * [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59): simplified representation of a body of data
 * Lossless/lossy compression: decompresses data to its original form without any loss/reduces file size by eliminating data
 * [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43): data that provides information about other data
 * Computer Network: interconnected devices that can share and exchange data with each other

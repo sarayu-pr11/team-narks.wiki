@@ -26,7 +26,7 @@
 * MVC: way to organize code by dividing program logic into interconnected elements
 * Code sequence: set of coded steps carried out in a specific order
     * [Procedures/functions](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/reminders.html#L47): segments of code that performs a specific task/performs a task and returns value(s)
-    * Procedural abstraction:
+    * Procedural abstraction: properties of a procedure are separated from how it is implemented
 * OOP: computer program that organizes software around objects over functions
     * [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19): code template for creating an object, defines variables and methods
     * [Attribute](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/tips.html#L34): property or characteristic of an object

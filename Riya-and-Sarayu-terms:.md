@@ -1,54 +1,78 @@
-Binary: number system consisting of 1s and 0s; the primary language used by computers in order to comprehend human logic
+## Binary: number system consisting of 1s and 0s; the primary language used by computers in order to comprehend human logic
+
+## Hexadecimal: an alphanumeric system consisting of number 0-9 and letters a-f; another language used mainly for pictures and RGB.   
+* Ex: Color Codes in HTML and CSS. One hexadecimal digit is equivalent to four binary digits. 
+
+## Bit:  one unit in a binary sequence; EX. 01 = 2 bits A bit is a binary digit, the smallest increment of data on a computer.
+
+## Nibble: 4 bits
+
+## Byte: 8 bits; 11111111 = 255
+
+## Computer Network: interconnected computing devices that can exchange data and share resources with each other
+* ex: instant message, or check the weather on your phone, you're using an API
+- In our code we use data from other sources (API) which interact with each other:
 
 
-Hexadecimal: an alphanumeric system consisting of number 0-9 and letters a-f; another language used mainly for pictures and RGB
-
-Bit:  one unit in a binary sequence; EX. 01 = 2 bits
-
-Nibble: 4 bits
-
-Byte: 8 bits; 11111111 = 255
-
-Computer Network: interconnected computing devices that can exchange data and share resources with each other
-
-Parallel/Distributed computing: parallel computing on a single computer uses multiple processors to process tasks in parallel; distributed parallel computing uses multiple computing devices to process those tasks
+## Parallel/Distributed computing: parallel computing on a single computer uses multiple processors to process tasks in parallel; distributed parallel computing uses multiple computing devices to process those tasks
 Ex. Functions in code that can run simultaneously; functions that depend on another before they can run
- 
-Protocol, TCP/IP, HTTP, GET, POST: a set of rules or procedures for transmitting data between electronic devices; a set of rules that governs the connection of computer systems to the internet; application-layer protocol for transmitting hypermedia documents; While connected to another computer using an FTP, get is a command line command used to download a file or files from that computer; When power is turned on, POST (Power-On Self-Test) is the diagnostic testing sequence that a computer's basic input/output system (or "starting program") runs to determine if the computer keyboard, random access memory, disk drives, and other hardware are working correctly.
 
-https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L85
+## Protocol: a set of rules or procedures for transmitting data between electronic devices; 
 
-https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L113
+## TCP/IP: a set of rules that governs the connection of computer systems to the internet 
+* (ex: higher layer (TCP) disassembles message content into small "data packets". Then these packets are transmitted across the internet to be re-assembled by the receiving computer's TCP back to messages original content)
 
-Library, Dependencies, Import: Libraries in programming languages are collections of prewritten code that users can use to optimize tasks; a dependency in programming is an essential functionality that's essential for a different part of the code to work; an import is when one module gains access to the code in another module by the process of importing it
+##  HTTP: application-layer protocol for transmitting hypermedia documents; 
+*  client-server protocol,
+*  requests are initiated by the recipient - usually the web browser
 
+## GET: While connected to another computer using an FTP, get is a command line command used to download a file or files from that computer
+* usually used in cases when the data does not contain sensitive things
+
+## POST: When power is turned on, POST (Power-On Self-Test) is the diagnostic testing sequence that a computer's basic input/output system (or "starting program") runs to determine if the computer keyboard, random access memory, disk drives, and other hardware are working correctly
+* Basically is used to send data to update a resource
+* Usually the data contains sensitive information
+
+******RUNTIME EXAMPLE:******
+* https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L85
+
+* https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L113
+
+## Library: collections of prewritten code that users can use to optimize tasks
+
+## Dependencies: An essential functionality needed for a piece of code to work
+
+## Import: an import is when one module gains access to the code in another module by the process of importing it
+
+******RUNTIME EXAMPLE:******
 https://github.com/sarayu-pr11/team-narks/blob/7041446bbed0866fac753cc67fe6fbac7f0f1ce7/main.py#L5 
 Ex. APIs, import modules in python, any python file
 
-CRUD: Create Read Update Delete; mainly used for databases
+## CRUD: Create Read Update Delete; mainly used for databases
 Ex. crud in our project
 
 https://github.com/sarayu-pr11/team-narks/tree/main/templates/crud
 
-Sort, Search-Linear/Binary: Sorting is used in python lists when a specific item is required; Linear search goes in order from the first to the last index when searching while Binary searching starts in the center and moves outward
+## Sort: Sorting is used in python lists when a specific item is required;
+## Linear search: goes in order from the first to the last index when searching 
+## Binary searching: starts in the center and moves outward
 
-Metadata: a set of data that describes and gives information about other data.
+## Metadata: a set of data that describes and gives information about other data.
 
-Blueprints:  high-level plan or outline used in the development of software.
-Data, Data Abstraction:
-Data:  Any information that is processed/ stored in a computer. Examples: text documents, images, audio clips, software programs, etc.
-Data Abstraction: a simplified representation of data so it makes it easier to read and understand
+## Blueprints:  high-level plan or outline used in the development of software. Redirects main.py files, used in better organization for project
 
-Lossless/Lossy Compression:
-Lossless:  class of data compression algorithms that allows the original data to be perfectly reconstructed from the compressed data. Lossless compression methods are reversible.
-Lossy:  method of data compression in which the size of the file is reduced by eliminating data in the file.
+## Data:  Any information that is processed/ stored in a computer. Examples: text documents, images, audio clips, software programs, etc.
+## Data Abstraction: a simplified representation of data so it makes it easier to read and understand
 
-Function: self contained" modules of code that accomplish a specific task. 
+## Lossless:  class of data compression algorithms that allows the original data to be perfectly reconstructed from the compressed data. Lossless compression methods are reversible.
+## Lossy:  method of data compression in which the size of the file is reduced by eliminating data in the file.
 
-OOP - Object Oriented Programming
+## Function: self contained" modules of code that accomplish a specific task. 
 
-Class - A class is a blueprint that defines the variables and the methods common to all objects of a certain kind.
+## OOP - Object Oriented Programming
 
-Attribute - changeable property or characteristic of some component of a program that can be set to different values.
+## Class - A class is a blueprint that defines the variables and the methods common to all objects of a certain kind.
+
+## Attribute - changeable property or characteristic of some component of a program that can be set to different values.
 
 Object- instance of a class

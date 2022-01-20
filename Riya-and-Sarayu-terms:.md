@@ -109,6 +109,12 @@ ex:
                 <img style="text-align: center" src="/static/assets/flamingo.gif"  height="300" width="300">
                 <img style="text-align: center" src="/static/assets/speech.png"  height="275" width="290">
             
+## Fetch: to send data to a server to create/update a resource
+  function get_random_dog_image(){
+
+          url = "https://dog.ceo/api/breeds/image/random";
+
+          fetch(url)
 
 ## Blueprints:  high-level plan or outline used in the development of software. Redirects main.py files, used in better organization for project
 app_crud = Blueprint('crud', __name__,

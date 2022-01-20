@@ -106,7 +106,26 @@ ex:
 ## Lossless:  class of data compression algorithms that allows the original data to be perfectly reconstructed from the compressed data. Lossless compression methods are reversible.
 ## Lossy:  method of data compression in which the size of the file is reduced by eliminating data in the file.
 
-## Function: self contained" modules of code that accomplish a specific task. 
+## Function: self contained" modules of code that accomplish a specific task.
+ function play1() {
+        var audio = document.getElementById("audio");
+        audio.play();
+    }
+
+    function play2() {
+        var audio = document.getElementById("audi");
+        audio.play();
+    }
+
+    function play3() {
+        var audio = document.getElementById("aud");
+        audio.play();
+    }
+
+    function play4() {
+        var audio = document.getElementById("au");
+        audio.play();
+    } 
 
 ## OOP - Object Oriented Programming
 

@@ -107,6 +107,12 @@ let sorted = array.sort(function(a,b) {return a-b})
 
 ## Class - A class is a blueprint that defines the variables and the methods common to all objects of a certain kind.
 
+Ex: Vehicles 
+
 ## Attribute - changeable property or characteristic of some component of a program that can be set to different values.
+Ex: Model of Car, Year it was made, color
 
 Object- instance of a class
+Ex: Cars
+
+Methods in OOP: are like drive and brake function

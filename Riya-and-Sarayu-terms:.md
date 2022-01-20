@@ -35,9 +35,17 @@ Ex. Functions in code that can run simultaneously; functions that depend on anot
 ## GET: While connected to another computer using an FTP, get is a command line command used to download a file or files from that computer
 * usually used in cases when the data does not contain sensitive things
 
+@app.route('/reminders/', methods=['POST'])
+def storeNotes():
+    #kdf = open('/tmp/KammyDebug.txt', 'wt+')
+
 ## POST: When power is turned on, POST (Power-On Self-Test) is the diagnostic testing sequence that a computer's basic input/output system (or "starting program") runs to determine if the computer keyboard, random access memory, disk drives, and other hardware are working correctly
 * Basically is used to send data to update a resource
 * Usually the data contains sensitive information
+
+@app.route('/reminders/', methods=['POST'])
+def storeNotes():
+    #kdf = open('/tmp/KammyDebug.txt', 'wt+')
 
 ******RUNTIME EXAMPLE:******
 * https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L85

@@ -13,7 +13,7 @@
     * HTTP: fetches resources such as HTML documents
     * [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113): method that retrieves and requests data from a server
     * [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85): method that sends data to the server
-* Libraries: collection of resources used by computer programs
+* [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2): collection of resources used by computer programs
     * [Dependencies](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2): pieces of software that rely on others in order to function
     * [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5): transfers code from a file into another program
 * [Web API](https://github.com/sarayu-pr11/team-narks/blob/main/main.py#:~:text=%40app.route(%27/riya_abt,html%22%2C%20results%3Dtext)): framework to create HTTP based services for a web browser

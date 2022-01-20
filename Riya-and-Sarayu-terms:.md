@@ -175,6 +175,17 @@ Ex: Vehicles
 ## Attribute - changeable property or characteristic of some component of a program that can be set to different values.
 Ex: Model of Car, Year it was made, color
 
+##Request: a message sent between objects.
+
+    payload = "{ \"key1\": \"value\",\"key2\": \"value\"}"
+    headers = {
+        'content-type': "application/json",
+        'x-rapidapi-host': "motivational-quotes1.p.rapidapi.com",
+        'x-rapidapi-key': "066e279e11mshd6855dd2ac40d0dp19761ajsn088d1e5fbc92"
+    }
+
+    response = requests.request("POST", url, data=payload, headers=headers)
+
 Object- instance of a class
 Ex: Cars
 

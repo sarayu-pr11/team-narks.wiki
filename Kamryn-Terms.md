@@ -18,7 +18,7 @@
     * [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5): transfers code from a file into another program
 * [Web API](https://github.com/sarayu-pr11/team-narks/blob/main/main.py#:~:text=%40app.route(%27/riya_abt,html%22%2C%20results%3Dtext)): framework to create HTTP based services for a web browser
     * REST: api that follows the constraints of REST style and allows interactions with restful web services
-    * FETCH: api that allows you to make HTTP requests to servers from web browsers
+    * [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75): api that allows you to make HTTP requests to servers from web browsers
     * Async: allows multiple operations to run at the same time in an independent manner
     * [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158): client-side computer requests data
     * [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158): server-side computer responds to request

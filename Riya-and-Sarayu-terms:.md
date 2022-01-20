@@ -110,7 +110,7 @@ ex: images/assets from data folder
  
   <img src="/static/assets/note.png" id="img1" onclick="play1()" height="270" width="480">
             <audio id="audio" src="/static/assets/mozart.mp3" typeof="mpeg"></audio>
-        </div>
+     
 
 
 function play1() {

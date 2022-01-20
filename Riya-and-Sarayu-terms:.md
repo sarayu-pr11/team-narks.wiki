@@ -17,6 +17,7 @@ Ex. Functions in code that can run simultaneously; functions that depend on anot
 Protocol, TCP/IP, HTTP, GET, POST: a set of rules or procedures for transmitting data between electronic devices; a set of rules that governs the connection of computer systems to the internet; application-layer protocol for transmitting hypermedia documents; While connected to another computer using an FTP, get is a command line command used to download a file or files from that computer; When power is turned on, POST (Power-On Self-Test) is the diagnostic testing sequence that a computer's basic input/output system (or "starting program") runs to determine if the computer keyboard, random access memory, disk drives, and other hardware are working correctly.
 
 https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L85
+
 https://github.com/sarayu-pr11/team-narks/blob/main/main.py#L113
 
 Library, Dependencies, Import: Libraries in programming languages are collections of prewritten code that users can use to optimize tasks; a dependency in programming is an essential functionality that's essential for a different part of the code to work; an import is when one module gains access to the code in another module by the process of importing it

@@ -1,8 +1,8 @@
 * Binary/hexadecimal: 0’s and 1’s/base 16 with 0-9 and a-f
-    * Bit: smallest unit of binary 
+    * Bit: smallest unit of binary, 0's or 1's
     * Nibble: 4 bits
     * Byte: 8 bits
-* Data: information to be moved or processed
+* Data: information to be moved, processed, or stored
     * [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59): simplified representation of a body of data
 * Lossless/lossy compression: decompresses data to its original form without any loss/reduces file size by eliminating data
 * [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43): data that provides information about other data

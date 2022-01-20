@@ -109,7 +109,7 @@ ex:
                 <img style="text-align: center" src="/static/assets/flamingo.gif"  height="300" width="300">
                 <img style="text-align: center" src="/static/assets/speech.png"  height="275" width="290">
             
-## Fetch: to send data to a server to create/update a resource
+## Fetch:  retrieval of data by a software program, script, or hardware device. After being retrieved, the data is moved to an alternate location or displayed on a screen
   function get_random_dog_image(){
 
           url = "https://dog.ceo/api/breeds/image/random";
@@ -159,7 +159,14 @@ function play1() {
         audio.play();
     } 
 
-## OOP - Object Oriented Programming
+## OOP - Object-Oriented Programming
+Response: the first computer sends a request for some data and the second responds to the request/ how long it takes for computer to respond to whatever you asked it do: 
+
+ url = "https://dog.ceo/api/breeds/image/random";
+
+          fetch(url)
+              .then(function(response){
+                  return response.json();
 
 ## Class - A class is a blueprint that defines the variables and the methods common to all objects of a certain kind.
 

@@ -59,6 +59,10 @@ https://github.com/sarayu-pr11/team-narks/blob/main/__init__.py#L2
 
 ## Import: an import is when one module gains access to the code in another module by the process of importing it
 
+import random
+number = random.randint(1,100)
+
+
 ******RUNTIME EXAMPLE:******
 https://github.com/sarayu-pr11/team-narks/blob/7041446bbed0866fac753cc67fe6fbac7f0f1ce7/main.py#L5 
 Ex. APIs, import modules in python, any python file

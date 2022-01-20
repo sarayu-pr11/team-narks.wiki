@@ -55,6 +55,7 @@ def storeNotes():
 ## Library: collections of prewritten code that users can use to optimize tasks
 
 ## Dependencies: An essential functionality needed for a piece of code to work
+https://github.com/sarayu-pr11/team-narks/blob/main/__init__.py#L2
 
 ## Import: an import is when one module gains access to the code in another module by the process of importing it
 

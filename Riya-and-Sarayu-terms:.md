@@ -2,7 +2,8 @@
 
 ## Hexadecimal: an alphanumeric system consisting of number 0-9 and letters a-f; another language used mainly for pictures and RGB.   
 * Ex: Color Codes in HTML and CSS. One hexadecimal digit is equivalent to four binary digits. 
-  .button:hover {
+ 
+ .button:hover {
             background-color: #f9ece7;
             color: #44312b;
         }

@@ -55,7 +55,6 @@ https://github.com/sarayu-pr11/team-narks/blob/7041446bbed0866fac753cc67fe6fbac7
 Ex. APIs, import modules in python, any python file
 
 ## CRUD: Create Read Update Delete; mainly used for databases
-Ex. crud in our project
 
 https://github.com/sarayu-pr11/team-narks/tree/main/templates/crud
 
@@ -99,6 +98,11 @@ ex:
             
 
 ## Blueprints:  high-level plan or outline used in the development of software. Redirects main.py files, used in better organization for project
+app_crud = Blueprint('crud', __name__,
+                     url_prefix='/crud',
+                     template_folder='templates/crud/',
+                     static_folder='static',
+                     static_url_path='static')
 
 ## Data:  Any information that is processed/ stored in a computer. Examples: text documents, images, audio clips, software programs, etc.
 ## Data Abstraction: a simplified representation of data so it makes it easier to read and understand

@@ -92,6 +92,11 @@ let sorted = array.sort(function(a,b) {return a-b})
      console.log(wasItFound);
 
 ## Metadata: a set of data that describes and gives information about other data.
+ex: <div class="grid-item">
+                <img style="text-align: center" src="/static/assets/flamingo.gif"  height="300" width="300">
+                <img style="text-align: center" src="/static/assets/speech.png"  height="275" width="290">
+            </div>
+        </div>
 
 ## Blueprints:  high-level plan or outline used in the development of software. Redirects main.py files, used in better organization for project
 

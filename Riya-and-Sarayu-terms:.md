@@ -2,6 +2,11 @@
 
 ## Hexadecimal: an alphanumeric system consisting of number 0-9 and letters a-f; another language used mainly for pictures and RGB.   
 * Ex: Color Codes in HTML and CSS. One hexadecimal digit is equivalent to four binary digits. 
+  .button:hover {
+            background-color: #f9ece7;
+            color: #44312b;
+        }
+
 
 ## Bit:  one unit in a binary sequence; EX. 01 = 2 bits A bit is a binary digit, the smallest increment of data on a computer.
 

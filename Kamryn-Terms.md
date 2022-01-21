@@ -1,4 +1,4 @@
-* Binary/hexadecimal: 0’s and 1’s/base 16 with 0-9 and a-f
+* Binary/hexadecimal: language used by computers which consists of 0’s and 1’s/alphanumeric system base 16 with 0-9 and a-f
     * Bit: smallest unit of binary, 0's or 1's
     * Nibble: 4 bits
     * Byte: 8 bits
@@ -17,7 +17,7 @@
     * [Dependencies](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2): pieces of code that are essential for other parts of code to work (libraries or packages)
     * [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5): transfers code from a file into another program
 * [Web API](https://github.com/sarayu-pr11/team-narks/blob/main/main.py#:~:text=%40app.route(%27/riya_abt,html%22%2C%20results%3Dtext)): framework to create HTTP based services for a web browser
-    * REST: api that follows the constraints of REST style and allows interactions with restful web services
+    * REST: api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data
     * [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75): api that allows you to make HTTP requests to servers from web browsers
     * Async: allows multiple operations to run at the same time in an independent manner
     * [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158): client-side computer requests data

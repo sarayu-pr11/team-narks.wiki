@@ -6,10 +6,10 @@
     * [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59): simplified representation of a body of data
 * Lossless/lossy compression: decompresses data to its original form without any loss/reduces file size by eliminating data
 * [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43): data that provides information about other data
-* Computer Network: interconnected devices that can share and exchange data with each other
-    * Parallel/distributed computing: simultaneous use of processors to execute separate computational problems/links multiple computer servers over a network
+* Computer Network: interconnected devices that can share and exchange data with each other (ex: instant messaging allows for back and forth communication between two users of a device)
+    * Parallel/distributed computing: single computer carries out multiple tasks simultaneously/requires multiple computing devices to process multiple tasks
 * Protocol: procedures for transmitting data between multiple devices
-    * TCP/IP: responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to
+    * TCP/IP: responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to 
     * HTTP: fetches resources such as HTML documents
     * [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113): method that retrieves and requests data from a server
     * [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85): method that sends data to the server

@@ -10,7 +10,7 @@
     * Parallel/distributed computing: single computer carries out multiple tasks simultaneously/requires multiple computing devices to process multiple tasks
 * Protocol: procedures for transmitting data between multiple devices
     * TCP/IP: responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to 
-    * HTTP: fetches resources such as HTML documents
+    * HTTP: transfers data over the internet, the foundation for any exchanging of data on the web (ex: "http" or "https" usually precedes url's because it is necessary to transmit data)
     * [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113): method that retrieves and requests data from a server
     * [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85): method that sends data to the server
 * [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2): collection of prewritten code used by computer programs
@@ -30,7 +30,7 @@
 * OOP: computer program that organizes software around objects over functions
     * [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19): code template for creating an object, defines variables and methods
     * [Attribute](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/tips.html#L34): property or characteristic of an object
-    * Method: procedure associated with a class, like a function
+    * Method: procedure associated with a class, like a function but within a class
     * [Object](https://github.com/sarayu-pr11/team-narks/blob/a9ccf3feeedeaed496a5ef1dd8f3a874b88ad760/templates/flashcards.html#L35): element or abstract data type in a class
 * [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form): basic operations that can be performed in databases, important for interacting with a database
 * Sort: arranges items from a list into order

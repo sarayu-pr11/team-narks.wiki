@@ -21,7 +21,7 @@
 |   Web API  |      |   framework to create HTTP based services for a web browser  |
 |   REST  |   ![](https://api.zestard.com/wp-content/uploads/2015/12/What-is-Rest-API-02-1.jpg)   |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
 |   Fetch  |   [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75)   |   api that allows you to make HTTP requests to servers from web browsers  |
-|   Async  |   ![](https://www.outsystems.com/blog/-/media/images/blog/posts/asynchronous-vs-synchronous-programming/asynchronous-vs-synchronous-programming-01.png?h=421&w=750&updated=20220111091642&hash=1DA66D2D2BDD7ED16C62940ABA1CBE1B)   |  allows multiple operations to run at the same time in an independent manner  |
+|   Async  |   ![](https://msl-network.readthedocs.io/en/latest/_images/sync_vs_async.png)   |  allows multiple operations to run at the same time in an independent manner  |
 |   Request  |   [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  client-side computer requests data  |
 |   Response  |   [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  server-side computer responds to request |
 |   Blueprints  |   [Blueprints](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/crud/app_crud.py#L7)   |  outline used during the process of software development, can be used to help organize main.py |

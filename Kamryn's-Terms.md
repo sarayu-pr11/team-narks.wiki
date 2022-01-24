@@ -21,11 +21,15 @@
 |   Web API]  |      |     |
 |   REST  |      |     |
 |   Fetch  |      |     |
-|     |      |     |
-|     |      |     |
-|     |      |     |
-|     |      |     |
-|     |      |     |
-|     |      |     |
-|     |      |     |
+|   Async  |      |     |
+|   Request  |      |     |
+|   Response  |      |     |
+|   Blueprints  |      |     |
+|   MVC  |      |     |
+|   Code sequence  |      |     |
+|   Procedures/functions  |      |     |
+|   Procedural abstraction  |      |     |
+|   OOP  |      |     |
+|   Class  |      |     |
+|   Attribute  |      |     |
 |     |      |     |

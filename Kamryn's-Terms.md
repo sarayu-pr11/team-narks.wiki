@@ -1,6 +1,6 @@
 | Term        | Example    | Definition    |
 | :----:     |    :----:   |    :----:   |
-|   Binary  |   ![](https://i.ytimg.com/vi/sXxwr66Y79Y/maxresdefault.jpg)  |  language used by computers which consists of 0’s and 1’s/alphanumeric system base 16 using 0-9 and a-f  |
+|   Binary/hexidecimal  |   ![](https://i.ytimg.com/vi/sXxwr66Y79Y/maxresdefault.jpg)  |  language used by computers which consists of 0’s and 1’s/alphanumeric system base 16 using 0-9 and a-f  |
 |   Bit  |      |  smallest unit of binary, 0's or 1's  |
 |   Nibble  |      |  4 bits  |
 |   Byte  |      |  8 bits |

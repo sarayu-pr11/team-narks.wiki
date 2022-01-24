@@ -25,7 +25,7 @@
 |   Request  |   [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  client-side computer requests data  |
 |   Response  |   [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  server-side computer responds to request |
 |   Blueprints  |   [Blueprints](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/crud/app_crud.py#L7)   |  outline used during the process of software development, can be used to help organize main.py |
-|   MVC  |      |  way to organize code by dividing program logic into interconnected elements  |
+|   MVC  |   ![](https://media.geeksforgeeks.org/wp-content/uploads/20210629165722/mvc.png)   |  way to organize code by dividing program logic into interconnected elements  |
 |   Code sequence  |      |   set of coded steps carried out in a specific order  |
 |   Procedures/functions  |   [Procedures/functions](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/reminders.html#L47)   |  segments of code that performs a specific task/performs a task and returns value(s) |
 |   Procedural abstraction  |      |   properties of a procedure are separated from how it is implemented  |

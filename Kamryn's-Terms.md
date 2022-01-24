@@ -5,15 +5,15 @@
 |   Nibble  |      |  4 bits  |
 |   Byte  |      |  8 bits |
 |   Data  |      |  information to be moved, processed, or stored | 
-|   Data Abstraction  |      |   simplified representation of a body of data  |
+|   Data Abstraction  |   [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59)   |   simplified representation of a body of data  |
 |   Lossless/lossy compression  |      |   decompresses data to its original form without any loss/reduces file size by eliminating data  |
-|   Metadata  |      |  data that provides information about other data  |
+|   Metadata  |   [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43)   |  data that provides information about other data  |
 |   Computer Network  |      |   interconnected devices that can share and exchange data with each other   |
 |   Parallel/distributed computing  |      |  single computer carries out multiple tasks simultaneously/requires multiple computing devices to process multiple tasks  |
 |   Protocol  |      |  procedures for transmitting data between multiple devices  |
 |   TCP/IP  |      |  responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to  |
 |   HTTP  |      |  transfers data over the internet, the foundation for any exchanging of data on the web  |
-|   GET  |      |   method that retrieves and requests data from a server  |
+|   GET  |   [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113)   |   method that retrieves and requests data from a server  |
 |   POST  |      |  method that sends data to the server  |
 |   Libraries  |      |  collection of prewritten code used by computer programs  |
 |   Dependencies  |      |  pieces of code that are essential for other parts of code to work  |

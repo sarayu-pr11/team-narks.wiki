@@ -14,26 +14,26 @@
 |   TCP/IP  |      |  responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to  |
 |   HTTP  |      |  transfers data over the internet, the foundation for any exchanging of data on the web  |
 |   GET  |      |   method that retrieves and requests data from a server  |
-|   POST  |      |     |
-|   Libraries  |      |     |
-|   Dependencies  |      |     |
-|   Import  |      |     |
-|   Web API]  |      |     |
-|   REST  |      |     |
-|   Fetch  |      |     |
-|   Async  |      |     |
-|   Request  |      |     |
-|   Response  |      |     |
-|   Blueprints  |      |     |
-|   MVC  |      |     |
-|   Code sequence  |      |     |
-|   Procedures/functions  |      |     |
-|   Procedural abstraction  |      |     |
-|   OOP  |      |     |
-|   Class  |      |     |
-|   Attribute  |      |     |
-|   Method  |      |     |
-|   Object  |      |     |
-|   CRUD  |      |     |
-|   Sort  |      |     |
-|   linear/binary search  |      |     |
+|   POST  |      |  method that sends data to the server  |
+|   Libraries  |      |  collection of prewritten code used by computer programs  |
+|   Dependencies  |      |  pieces of code that are essential for other parts of code to work  |
+|   Import  |      |  transfers code from a file into another program  |
+|   Web API  |      |   framework to create HTTP based services for a web browser  |
+|   REST  |      |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
+|   Fetch  |      |   api that allows you to make HTTP requests to servers from web browsers  |
+|   Async  |      |  allows multiple operations to run at the same time in an independent manner  |
+|   Request  |      |  client-side computer requests data  |
+|   Response  |      |  server-side computer responds to request |
+|   Blueprints  |      |  outline used during the process of software development, can be used to help organize main.py |
+|   MVC  |      |  way to organize code by dividing program logic into interconnected elements  |
+|   Code sequence  |      |   set of coded steps carried out in a specific order  |
+|   Procedures/functions  |      |  segments of code that performs a specific task/performs a task and returns value(s) |
+|   Procedural abstraction  |      |   properties of a procedure are separated from how it is implemented  |
+|   OOP  |      |   computer program that organizes software around objects over functions  |
+|   Class  |      |   code template for creating an object, defines variables and methods |
+|   Attribute  |      |     property or characteristic of an object |
+|   Method  |      |   procedure associated with a class, like a function but within a class  |
+|   Object  |      |   element or abstract data type in a class  |
+|   CRUD  |      |  basic operations that can be performed in databases, important for interacting with a database   |
+|   Sort  |      |  arranges items from a list into order  |
+|   linear/binary search  |      |  starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found   |

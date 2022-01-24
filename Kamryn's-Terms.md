@@ -1,9 +1,9 @@
 | Term        | Example    | Definition    |
 | :----:     |    :----:   |    :----:   |
-|   Binary/hexadecimal  |   ![](https://i.ytimg.com/vi/sXxwr66Y79Y/maxresdefault.jpg)  |  language used by computers which consists of 0’s and 1’s/alphanumeric system base 16 using 0-9 and a-f  |
-|   Bit  |      |  smallest unit of binary, 0's or 1's  |
-|   Nibble  |      |  4 bits  |
-|   Byte  |      |  8 bits |
+|   Binary/hexadecimal  |   ![](https://i.ytimg.com/vi/sXxwr66Y79Y/maxresdefault.jpg)  |  The language used by computers which consists of 0’s and 1’s/An alphanumeric system with base 16, using 0-9 and a-f |
+|   Bit  |      |  Smallest unit of binary, can either be 0's or 1's  |
+|   Nibble  |      |  1 nibble = 4 bits  |
+|   Byte  |      |  1 byte = 8 bits |
 |   Data  |   [Data](https://github.com/sarayu-pr11/team-narks/blob/main/static/assets/kamryn.png)   |  information to be moved, processed, or stored | 
 |   Data Abstraction  |   [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59)   |   simplified representation of a body of data  |
 |   Lossless/lossy compression  |  ![](https://d3e3a9wpte0df0.cloudfront.net/wp-content/uploads/2020/04/lossy-data-info-1.jpg)    |   decompresses data to its original form without any loss/reduces file size by eliminating data  |

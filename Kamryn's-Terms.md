@@ -1,4 +1,4 @@
-| Term        | Examples    | Definition    |
+| Term        | Example    | Definition    |
 | :----:     |    :----:   |    :----:   |
 |   Binary  |      |  language used by computers which consists of 0’s and 1’s/alphanumeric system base 16 using 0-9 and a-f  |
 |   Bit  |      |  smallest unit of binary, 0's or 1's  |
@@ -24,16 +24,16 @@
 |   Async  |      |  allows multiple operations to run at the same time in an independent manner  |
 |   Request  |   [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  client-side computer requests data  |
 |   Response  |   [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  server-side computer responds to request |
-|   Blueprints  |      |  outline used during the process of software development, can be used to help organize main.py |
+|   Blueprints  |   [Blueprints](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/crud/app_crud.py#L7)   |  outline used during the process of software development, can be used to help organize main.py |
 |   MVC  |      |  way to organize code by dividing program logic into interconnected elements  |
 |   Code sequence  |      |   set of coded steps carried out in a specific order  |
-|   Procedures/functions  |      |  segments of code that performs a specific task/performs a task and returns value(s) |
+|   Procedures/functions  |   [Procedures/functions](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/reminders.html#L47)   |  segments of code that performs a specific task/performs a task and returns value(s) |
 |   Procedural abstraction  |      |   properties of a procedure are separated from how it is implemented  |
 |   OOP  |      |   computer program that organizes software around objects over functions  |
-|   Class  |      |   code template for creating an object, defines variables and methods |
-|   Attribute  |      |     property or characteristic of an object |
+|   Class  |   [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19)   |   code template for creating an object, defines variables and methods |
+|   Attribute  |  [Attribute](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/tips.html#L34)    |     property or characteristic of an object |
 |   Method  |      |   procedure associated with a class, like a function but within a class  |
-|   Object  |      |   element or abstract data type in a class  |
-|   CRUD  |      |  basic operations that can be performed in databases, important for interacting with a database   |
+|   Object  |   [Object](https://github.com/sarayu-pr11/team-narks/blob/a9ccf3feeedeaed496a5ef1dd8f3a874b88ad760/templates/flashcards.html#L35)   |   element or abstract data type in a class  |
+|   CRUD  |   [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form)   |  basic operations that can be performed in databases, important for interacting with a database   |
 |   Sort  |      |  arranges items from a list into order  |
-|   linear/binary search  |      |  starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found   |
+|   linear/binary search  |    [linear/binary search](https://github.com/sarayu-pr11/team-narks/blob/main/templates/riya_abt.html#:~:text=/*%20let%20array%20%3D%20%5B1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%2C11%2C12%2C13%2C14%2C15%2C16%2C17%2C20%2C24%2C25%2C28%2C29%2C30%2C39%2C400000%2C5000000,*/)   |  starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found   |

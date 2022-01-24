@@ -14,8 +14,8 @@
 |   TCP/IP  |      |  responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to  |
 |   HTTP  |      |  transfers data over the internet, the foundation for any exchanging of data on the web  |
 |   GET  |   [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113)   |   method that retrieves and requests data from a server  |
-|   POST  |      |  method that sends data to the server  |
-|   Libraries  |      |  collection of prewritten code used by computer programs  |
+|   POST  |   [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85)   |  method that sends data to the server  |
+|   Libraries  |   [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  collection of prewritten code used by computer programs  |
 |   Dependencies  |      |  pieces of code that are essential for other parts of code to work  |
 |   Import  |      |  transfers code from a file into another program  |
 |   Web API  |      |   framework to create HTTP based services for a web browser  |

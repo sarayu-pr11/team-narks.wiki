@@ -32,7 +32,7 @@
 |   OOP  |   ![](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/OOP_Objects.png)   |   computer program that organizes software around objects over functions  |
 |   Class  |   [Class](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L19)   |   code template for creating an object, defines variables and methods |
 |   Attribute  |  [Attribute](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/tips.html#L34)    |     property or characteristic of an object |
-|   Method  |      |   procedure associated with a class, like a function but within a class  |
+|   Method  |   [Method](https://github.com/sarayu-pr11/team-narks/blob/16c0f45e00fd23ca1751ac936c71df3669282aa5/templates/flashcards.html#L80)   |   procedure associated with a class, like a function but within a class  |
 |   Object  |   [Object](https://github.com/sarayu-pr11/team-narks/blob/a9ccf3feeedeaed496a5ef1dd8f3a874b88ad760/templates/flashcards.html#L35)   |   element or abstract data type in a class  |
 |   CRUD  |   [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form)   |  basic operations that can be performed in databases, important for interacting with a database   |
 |   Sort  |   ![](https://embed-ssl.wistia.com/deliveries/70d6f4e10e2badb5ef394f00c17ad2bc1c14f6e7.jpg)   |  arranges items from a list into order  |

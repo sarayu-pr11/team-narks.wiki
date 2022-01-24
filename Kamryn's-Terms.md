@@ -35,5 +35,5 @@
 |   Method  |      |   procedure associated with a class, like a function but within a class  |
 |   Object  |   [Object](https://github.com/sarayu-pr11/team-narks/blob/a9ccf3feeedeaed496a5ef1dd8f3a874b88ad760/templates/flashcards.html#L35)   |   element or abstract data type in a class  |
 |   CRUD  |   [CRUD](https://github.com/sarayu-pr11/team-narks/blob/main/templates/crud/app_crud.py#:~:text=CRUD%20create/add-,%40app_crud.route(%27/create/%27%2C%20methods%3D%5B%22POST%22%5D),return%20redirect(url_for(%27crud.crud%27)),-%23%20Search%20Form)   |  basic operations that can be performed in databases, important for interacting with a database   |
-|   Sort  |      |  arranges items from a list into order  |
+|   Sort  |   ![](https://embed-ssl.wistia.com/deliveries/70d6f4e10e2badb5ef394f00c17ad2bc1c14f6e7.jpg)   |  arranges items from a list into order  |
 |   linear/binary search  |   ![](https://i2.wp.com/algorithms.tutorialhorizon.com/files/2019/08/Linear-Search-VS-Binary-Search.png?resize=548%2C462&ssl=1)   |  starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found   |

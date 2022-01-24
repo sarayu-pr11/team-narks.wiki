@@ -19,7 +19,7 @@
 |   Dependencies  |   [Dependencies](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  pieces of code that are essential for other parts of code to work  |
 |   Import  |   [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5)   |  transfers code from a file into another program  |
 |   Web API  |      |   framework to create HTTP based services for a web browser  |
-|   REST  |   ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.zestard.com%2Fblog%2Frest-api-benefits%2F&psig=AOvVaw1pnb5c3cxMwXcprhYtlYgT&ust=1643139604351000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMDnhamSy_UCFQAAAAAdAAAAABAD)   |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
+|   REST  |   ![](https://api.zestard.com/wp-content/uploads/2015/12/What-is-Rest-API-02-1.jpg)   |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
 |   Fetch  |   [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75)   |   api that allows you to make HTTP requests to servers from web browsers  |
 |   Async  |      |  allows multiple operations to run at the same time in an independent manner  |
 |   Request  |   [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  client-side computer requests data  |

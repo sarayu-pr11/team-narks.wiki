@@ -32,4 +32,8 @@
 |   OOP  |      |     |
 |   Class  |      |     |
 |   Attribute  |      |     |
-|     |      |     |
+|   Method  |      |     |
+|   Object  |      |     |
+|   CRUD  |      |     |
+|   Sort  |      |     |
+|   linear/binary search  |      |     |

@@ -8,7 +8,7 @@
 |   Data Abstraction  |   [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59)   |   simplified representation of a body of data  |
 |   Lossless/lossy compression  |  ![](https://d3e3a9wpte0df0.cloudfront.net/wp-content/uploads/2020/04/lossy-data-info-1.jpg)    |   decompresses data to its original form without any loss/reduces file size by eliminating data  |
 |   Metadata  |   [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43)   |  data that provides information about other data  |
-|   Computer Network  |      |   interconnected devices that can share and exchange data with each other   |
+|   Computer Network  |   ![](https://www.researchgate.net/profile/Shafii-Abdulhamid/publication/256017856/figure/fig1/AS:382256658042880@1468148497394/A-Simple-Computer-Network.png)   |   interconnected devices that can share and exchange data with each other   |
 |   Parallel/distributed computing  |      |  single computer carries out multiple tasks simultaneously/requires multiple computing devices to process multiple tasks  |
 |   Protocol  |      |  procedures for transmitting data between multiple devices  |
 |   TCP/IP  |      |  responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to  |

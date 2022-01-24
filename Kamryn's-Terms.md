@@ -4,7 +4,7 @@
 |   Bit  |      |  smallest unit of binary, 0's or 1's  |
 |   Nibble  |      |  4 bits  |
 |   Byte  |      |  8 bits |
-|   Data  |      |  information to be moved, processed, or stored | 
+|   Data  |   [Data](https://github.com/sarayu-pr11/team-narks/blob/main/static/assets/kamryn.png)   |  information to be moved, processed, or stored | 
 |   Data Abstraction  |   [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59)   |   simplified representation of a body of data  |
 |   Lossless/lossy compression  |  ![](https://d3e3a9wpte0df0.cloudfront.net/wp-content/uploads/2020/04/lossy-data-info-1.jpg)    |   decompresses data to its original form without any loss/reduces file size by eliminating data  |
 |   Metadata  |   [Metadata](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/kamryn_abt.html#L43)   |  data that provides information about other data  |

@@ -16,14 +16,14 @@
 |   GET  |   [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113)   |   method that retrieves and requests data from a server  |
 |   POST  |   [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85)   |  method that sends data to the server  |
 |   Libraries  |   [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  collection of prewritten code used by computer programs  |
-|   Dependencies  |      |  pieces of code that are essential for other parts of code to work  |
-|   Import  |      |  transfers code from a file into another program  |
+|   Dependencies  |   [Dependencies](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  pieces of code that are essential for other parts of code to work  |
+|   Import  |   [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5)   |  transfers code from a file into another program  |
 |   Web API  |      |   framework to create HTTP based services for a web browser  |
 |   REST  |      |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
-|   Fetch  |      |   api that allows you to make HTTP requests to servers from web browsers  |
+|   Fetch  |   [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75)   |   api that allows you to make HTTP requests to servers from web browsers  |
 |   Async  |      |  allows multiple operations to run at the same time in an independent manner  |
-|   Request  |      |  client-side computer requests data  |
-|   Response  |      |  server-side computer responds to request |
+|   Request  |   [Request](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  client-side computer requests data  |
+|   Response  |   [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  server-side computer responds to request |
 |   Blueprints  |      |  outline used during the process of software development, can be used to help organize main.py |
 |   MVC  |      |  way to organize code by dividing program logic into interconnected elements  |
 |   Code sequence  |      |   set of coded steps carried out in a specific order  |

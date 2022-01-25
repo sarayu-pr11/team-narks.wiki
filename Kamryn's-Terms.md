@@ -10,7 +10,7 @@
 |   Parallel/distributed computing  |   ![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)   |  single computer carries out multiple tasks simultaneously/requires multiple computing devices to process multiple tasks  |
 |   Protocol  |      |  procedures for transmitting data between multiple devices  |
 |   TCP/IP  |      |  responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to  |
-|   HTTP  |      |  transfers data over the internet, the foundation for any exchanging of data on the web  |
+|   HTTP  |   ![](https://603168-1953132-raikfcquaxqncofqfm.stackpathdns.com/wp-content/images/http_process_explained.jpg)   |  transfers data over the internet, the foundation for any exchanging of data on the web  |
 |   GET  |   [GET](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L113)   |   method that retrieves and requests data from a server  |
 |   POST  |   [POST](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L85)   |  method that sends data to the server  |
 |   Libraries  |   [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  collection of prewritten code used by computer programs  |

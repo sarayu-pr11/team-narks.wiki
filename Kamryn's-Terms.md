@@ -16,7 +16,7 @@
 |   Libraries  |   [Libraries](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  collection of prewritten code used by computer programs  |
 |   Dependencies  |   [Dependencies](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L2)   |  pieces of code that are essential for other parts of code to work  |
 |   Import  |   [Import](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L5)   |  transfers code from a file into another program  |
-|   Web API  |      |   framework to create HTTP based services for a web browser  |
+|   Web API  |   [Web API](https://github.com/sarayu-pr11/team-narks/blob/main/main.py#:~:text=%40app.route(%27/riya_abt,html%22%2C%20results%3Dtext))   |   framework to create HTTP based services for a web browser  |
 |   REST  |   ![](https://api.zestard.com/wp-content/uploads/2015/12/What-is-Rest-API-02-1.jpg)   |   api that follows the constraints of REST style and allows interactions with restful web services; uses HTTP requests to access data  |
 |   Fetch  |   [Fetch](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/riya_abt.html#L75)   |   api that allows you to make HTTP requests to servers from web browsers  |
 |   Async  |   ![](https://msl-network.readthedocs.io/en/latest/_images/sync_vs_async.png)   |  allows multiple operations to run at the same time in an independent manner  |

@@ -1,9 +1,7 @@
 | Term        | Example    | Definition    |
 | :----:     |    :----:   |    :----:   |
-|   Binary/hexadecimal  |   ![](https://i.ytimg.com/vi/sXxwr66Y79Y/maxresdefault.jpg)  |  Binary is the language used by computers which consists of 0’s and 1’s. Hexadecimal is an alphanumeric system with base 16, using 0-9 and a-f. |
-|   Bit  |      |  Smallest unit of binary represented by 0's and 1's.  |
-|   Nibble  |      |  1 nibble = 4 bits  |
-|   Byte  |      |  1 byte = 8 bits |
+|   Binary/Hexadecimal  |   ![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)|  Binary is the language used by computers which consists of 0’s and 1’s. Hexadecimal is an alphanumeric system with base 16, using 0-9 and a-f. 
+|   Bit/Nibble/Byte  |   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWmeLKAuYTtIuVN1cYyXJpCN9Cl2Zu3CxtQ5jDdPRHexbHONSUE72QCgsdzBKA9jTe7WE&usqp=CAU)   |  Smallest unit of binary represented by 0's and 1's. 1 nibble = 4 bits. 1 byte = 8 bits.  |
 |   Data  |   [Data](https://github.com/sarayu-pr11/team-narks/blob/main/static/assets/kamryn.png)   |  Information to be moved, processed, or stored.  | 
 |   Data Abstraction  |   [Data abstraction](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/flashcards.html#L59)   |   Simplified representation of a body of data. Variables are an example of data abstraction because once a variable is named, it is easy to reference and use later.  |
 |   Lossless/lossy compression  |  ![](https://d3e3a9wpte0df0.cloudfront.net/wp-content/uploads/2020/04/lossy-data-info-1.jpg)    |   Lossless compression decompresses data to its original form without any loss and maintains all information. Lossy compression reduces file size by permanently eliminating data.  |

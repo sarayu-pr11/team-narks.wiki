@@ -24,7 +24,7 @@
 |   Response  |   [Response](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/main.py#L158)   |  server-side computer responds to request |
 |   Blueprints  |   [Blueprints](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/crud/app_crud.py#L7)   |  outline used during the process of software development, can be used to help organize main.py |
 |   MVC  |   ![](https://media.geeksforgeeks.org/wp-content/uploads/20210629165722/mvc.png)   |  way to organize code by dividing program logic into interconnected elements  |
-|   Code sequence  |      |   set of coded steps carried out in a specific order  |
+|   Code Sequence  |   [Code Sequence](https://github.com/sarayu-pr11/team-narks/blob/main/main.py#:~:text=for%20ii%20in,placeholder%22%3A%22remind%20me...%22)   |   set of coded steps carried out in a specific order  |
 |   Procedures/functions  |   [Procedures/functions](https://github.com/sarayu-pr11/team-narks/blob/43417b0ed0c8c822cf649a15f85a8f2ef233e5d3/templates/reminders.html#L47)   |  segments of code that performs a specific task/performs a task and returns value(s) |
 |   Procedural abstraction  |    [creating function](https://github.com/sarayu-pr11/team-narks/blob/16c0f45e00fd23ca1751ac936c71df3669282aa5/templates/reminders.html#L47)/[calling function](https://github.com/sarayu-pr11/team-narks/blob/16c0f45e00fd23ca1751ac936c71df3669282aa5/templates/reminders.html#L75)  |   properties of a procedure are separated from how it is implemented  |
 |   OOP  |   ![](https://www3.ntu.edu.sg/home/ehchua/programming/java/images/OOP_Objects.png)   |   computer program that organizes software around objects over functions  |

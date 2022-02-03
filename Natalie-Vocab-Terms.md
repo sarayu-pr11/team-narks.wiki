@@ -44,18 +44,22 @@ Protocol: procedures for transmitting data between multiple devices
 * outline used during the process of software development
 ## MVC:
 * way to organize code by dividing program logic into interconnected elements
+* ![MVC](https://media.geeksforgeeks.org/wp-content/uploads/MVC-Design-Pattern.png)
 ## Code sequence:
 * set of coded steps carried out in a specific order
     * Procedures/functions: segments of code that performs a specific task/performs a task and returns value(s)
     * Procedural abstraction:
+* ![Code Sequence](https://media.gcflearnfree.org/content/5be4465477c0500354728440_11_08_2018/SSL_sequence_edit.jpg)
 ## OOP:
 * computer program that organizes software around objects over functions
     * Class: code template for creating an object, defines variables and methods
     * Attribute: property or characteristic of an object
     * Method: procedure associated with a class, like a function
     * Object: element or abstract data type in a class
+*![OOP](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20190501121513/inheritance.png)
 ## CRUD:
 * basic operations that can be performed in databases, important for interacting with a database
 * Sort: arranges items from a list into order
 ## Linear/Binary Search:
 * starts at the beginning of a data set and examines each item until a match is found/divides search interval in half and repeats division until a match is found
+* ![Binary Search](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)

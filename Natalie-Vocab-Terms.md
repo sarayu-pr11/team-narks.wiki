@@ -4,7 +4,7 @@
    * Bit: smallest unit of binary 
    * Nibble: 4 bits
    * Byte: 8 bits
-![Binary](https://www.wikihow.com/images/thumb/f/f8/Convert-Binary-to-Hexadecimal-Step-12-Version-2.jpg/aid1517259-v4-1200px-Convert-Binary-to-Hexadecimal-Step-12-Version-2.jpg)
+* ![Binary](https://www.wikihow.com/images/thumb/f/f8/Convert-Binary-to-Hexadecimal-Step-12-Version-2.jpg/aid1517259-v4-1200px-Convert-Binary-to-Hexadecimal-Step-12-Version-2.jpg)
 ## Data:
 * information to be moved or processed
 ![Data](https://www.northeastern.edu/graduate/blog/wp-content/uploads/2020/06/iStock-1221293664-1.jpg)
@@ -19,13 +19,13 @@
 * interconnected devices that can share and exchange data with each other
    * Parallel/distributed computing: simultaneous use of processors to execute separate computational problems/links multiple computer servers over a network
 Protocol: procedures for transmitting data between multiple devices
-![Computer Network](https://www.dummies.com/wp-content/uploads/networking-components.jpg)
+ *![Computer Network](https://www.dummies.com/wp-content/uploads/networking-components.jpg)
 ##     TCP/IP:
 * responsible for data delivery, transfers packet data/responsible for logical addressing, obtains the address that data is sent to
     * HTTP: fetches resources such as HTML documents
     * GET: method that retrieves and requests data from a server
     * POST: method that sends data to the server
-![TCP/IP](https://www.cloudflare.com/img/learning/cdn/tls-ssl/tcp-handshake-diagram.png)
+* ![TCP/IP](https://www.cloudflare.com/img/learning/cdn/tls-ssl/tcp-handshake-diagram.png)
 ## Libraries:
 * collection of resources used by computer programs
     * Dependencies: pieces of software that rely on others in order to function
@@ -33,6 +33,7 @@ Protocol: procedures for transmitting data between multiple devices
 ## Web API:
 * framework to create HTTP based services for a web browser
     * REST: api that follows the constraints of REST style and allows interactions with restful web services
+* ![Web API](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJLvd55vSTLUiARKDcEY-gllg0bBE1j0xx-xDCCinzG0kq1-1Ixfl5RZRCLrTTtUolqMw&usqp=CAU)
 ##     FETCH:
 * api that allows you to make HTTP requests to servers from web browsers
 ##     Async:

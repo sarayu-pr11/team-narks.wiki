@@ -3,18 +3,18 @@
 
 # Requirements
 ### The requirements for the create task code include those below and this is how my create task will implement these requirements. 
-* Data abstraction
+* Data abstraction *
 - a library that gets called in order to store all my questions rather than hard coding every single one
 - I would call the library in another piece of code so that it is usable in my code
 
 * Lists that manage complexity
 = I would make lists with each of the categories and subtopics for the questions so that they can easily be organized when compiled
 
-* Procedural Abstraction
+* Procedural Abstraction *
 - I would make many functions but one specific one would be onclick function so that when the user clicks the right answer, they would get points and also would advance on to the next questions. Some parameters that I would put on this function would be an if then statement to make sure only the right answer was chosen, how many tries it took them, and how many points they would receive
 - this function would be called when the buttons in the game for the answer choices are clicked
 
-* Algorithm Implementation
+* Algorithm Implementation *
 - I would include many algorithms that include:
 sequencing: the next question can only appear after the first one is done
 selection: would be used when seeing the minimum amount of attempts it took the user to complete the problem

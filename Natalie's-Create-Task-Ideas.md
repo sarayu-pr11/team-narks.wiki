@@ -1,6 +1,13 @@
 # Create Task Ideas for CB:
 
-## 1. Program Code
+***
+
+![puzzle](https://images.vexels.com/media/users/3/189976/isolated/lists/4bb5f4e171afd00d68a0fcf946a9d63d-toy-icon-puzzle.png)
+
+***
+
+## 1. Program Code ☑
+
  * Make a puzzle game that the user solves
  * The user can choose an image that they want to solve
       - 3 different options for puzzles
@@ -20,7 +27,10 @@
       - Randomize the placement of the pieces so the user will have a harder time finding the pieces and putting them in the right place
       - Randomize the pieces the hint button will show when the hint button is pressed
 
- ## 2. Video
+***
+
+ ## 2. Video ☑
+
  * Input image for the puzzle
  * Place pieces into the correct place (2 pieces)
  * Show different levels of difficulty
@@ -28,12 +38,22 @@
       - medium has 50 pieces
       - hard has 100 pieces
  * Show the hint button
+ * Show timer mode
 
-##  Extra Features:
+***
+
+##  Extra Features: [ideas to expand project]
+
  * Make the user input an image url that makes that link into the puzzle
  * Make a dark/light mode
+      - depending on the time of day, the puzzle game changes modes
  * Add a guide the where the pieces would go
  * Made a start over button that makes all the completed pieces go off of their place
  * Add a challenge mode that adds a timer and you have to solve the puzzle in a certain amount of time
+      - the puzzle has the same amount of pieces on each difficulty (20)
+           - easy has 120 seconds
+           - medium has 60 seconds
+           - hard has 30 seconds
+      - when the timer runs out and the puzzle isn't finished, then the user loses
 
 ***

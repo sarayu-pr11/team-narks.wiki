@@ -1,0 +1,36 @@
+ # Create Task Ideas for CB:
+
+ ## 1. Program Code
+ * Make a puzzle game that the user solves
+ * The user can choose an image that they want to solve
+      - 3 different options for puzzles
+      - maybe a later add a custom puzzle button that allows the user to enter in an image url and the computer turns that image into the puzzle
+ * The image is divided into pieces
+ * The number of pieces is decided by the user (easy, medium, hard)
+ * If the piece is placed in the correct spot, then the piece stays in place
+ * There is a hint button that shows where the piece goes
+ * List: different difficulties or different type of pieces
+ * Passing in Parameters:
+      - if the puzzle is completed, then send the user a message that says the puzzle is correct
+      - if a certain difficulty button is pressed, then the number of pieces on the puzzle increases
+           - the higher the difficulty, the higher number of puzzle pieces
+      - if the hint button is pressed, then a reference of the finished puzzle will show onto the screen
+* Algorithm:
+      - Randomize the placement of the pieces so the user will have a harder time finding the pieces and putting them in the right place
+      - Randomize the pieces the hint button will show when the hint button is pressed
+
+ ## 2. Video
+ * Input image for the puzzle
+ * Place pieces into the correct place (2 pieces)
+ * Show different levels of difficulty
+      - easy has 20 pieces
+      - medium has 50 pieces
+      - hard has 100 pieces
+ * Show the hint button
+
+##  EXTRA FEATURES:
+ * Make the user input an image url that makes that link into the puzzle
+ * Make a dark/light mode
+ * Add a guide the where the pieces would go
+ * Made a start over button that makes all the completed pieces go off of their place
+ * Add a challenge mode that adds a timer and you have to solve the puzzle in a certain amount of time

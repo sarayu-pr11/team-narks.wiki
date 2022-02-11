@@ -11,8 +11,9 @@
 = I would make lists with each of the categories and subtopics for the questions so that they can easily be organized when compiled
 
 * Procedural Abstraction *
-- I would make many functions but one specific one would be onclick function so that when the user clicks the right answer, they would get points and also would advance on to the next questions. Some parameters that I would put on this function would be an if then statement to make sure only the right answer was chosen, how many tries it took them, and how many points they would receive
+- I would make many functions but one specific one would be on click function so that when the user clicks the right answer, they would get points and also would advance on to the next questions. Some parameters that I would put on this function would be an if-then statement to make sure only the right answer was chosen, how many tries it took them, and how many points they would receive
 - this function would be called when the buttons in the game for the answer choices are clicked
+- another function would have the parameter that when the user types in the difficulty they want, the function will return the difficult they want stand that is what level they'll play on 
 
 * Algorithm Implementation *
 - I would include many algorithms that include:

@@ -16,4 +16,5 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 * The program could use an "on-click" call in the HTML portion in order trigger the procedure
 * When the user inputs their word by clicking an "ENTER" button, it will call the procedure which compares each of the user's letters to the word's letter
 6.  Instructions for output based on input and program functionality
-* 
+* If the user wins, the program will display an output of a banner that says "Congratulations, you won!" with an upbeat sound effect.
+* If the user loses, the program will display an output of a banner that says "Sorry, you lost." with a somber sound effect.

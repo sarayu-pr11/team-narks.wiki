@@ -46,6 +46,10 @@
 * Selection was done through the error count word list
 * Output was the score that was printed 
 
+### Still need to add:
+* Time Taken variable
+* Clean up terminal/run it on something with better design features?
+* Red colored text as you type -- not able to backspace?
 ***
 
 ***

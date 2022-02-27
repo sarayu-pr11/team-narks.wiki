@@ -33,4 +33,11 @@
 * Instructions for output: Can maybe play victory music, error sound when there is an error, congrats page, (the green?red character typing I've listed above could also be visual output)
 
 ***
-### Features I still need to add:
+### That was the plan, but for the first try of my create Task, I implemented:
+* User Input: User types in sentence
+* List: Hardcoded randomized list
+* Multiple procedures (most of my code was in procedures)
+* Sequencing: Procedures called in order at the end
+* Iteration was done in the while loop
+* Selection was done through the error count word list
+* Output was the score that was printed 

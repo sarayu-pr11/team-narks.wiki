@@ -1,3 +1,7 @@
+# INITIAL PLANNING
+***
+
+
 **Summary:** For my create task, I am creating a typing game like the nitro type that tests users' ability to type accurately, efficiently, and quickly. There will be a list of phrases that the user will have to type through. If users type in a reasonable amount of time and with accuracy, they are awarded a score/percentage. They can progress through a few levels. This game is essentially made to test the user's typing skills.
 
 ## Requirements:
@@ -33,7 +37,7 @@
 * Instructions for output: Can maybe play victory music, error sound when there is an error, congrats page, (the green?red character typing I've listed above could also be visual output)
 
 ***
-### That was the plan, but for the first try of my create Task, I implemented:
+# FIRST RUNTHROUGH IMPLIMENTATIONS
 * User Input: User types in sentence
 * List: Hardcoded randomized list
 * Multiple procedures (most of my code was in procedures)
@@ -41,3 +45,11 @@
 * Iteration was done in the while loop
 * Selection was done through the error count word list
 * Output was the score that was printed 
+
+***
+
+***
+# FIRST DRAFT SUBMISSION:
+* Video:
+* Code:
+* Written Prompts:

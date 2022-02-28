@@ -1,6 +1,6 @@
-Video:
-[Video](https://www.loom.com/share/944719199555433e860f734f174e48fd)
-3a)
+# [Video](https://www.loom.com/share/944719199555433e860f734f174e48fd)
+
+# 3a)
 * i. The overall purpose of my program is to simulate a trivia/jeopardy style game where users can choose their difficulty level and answer a random question.
 * ii. In the video, I demonstrate the entire program, as I go through each difficulty and how the score updates.
 * iii. The input of the program is when the user chooses a genre and a specific difficulty question that they desire. When the choose it, the output is the question being displayed. Another input is when the user chooses true or false and the output for that would be when the question is scored and the necessary points are added to the total.

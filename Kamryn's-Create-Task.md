@@ -21,6 +21,7 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 # Written Response
 
-| Question      | Answer    | Definition    |
-| :----:     |    :----:   |    :----:   |
+| Term        | Example    |
+| :----:     |    :----:   |
+|   Binary/Hexadecimal  |   ![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)|
 

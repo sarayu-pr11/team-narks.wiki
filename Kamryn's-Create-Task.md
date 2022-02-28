@@ -21,8 +21,8 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 #Written Response
 
-| Question       | Answer    | 
-| :----:     |    :----:   |    
+| Question       | Answer    | Definition |
+| :----:     |    :----:   |    :----:   |  
 |  3 a. Provide a written response that does all three of the following: Approx. 150 words (for all subparts of 3a combined) 
 i. Describes the overall purpose of the program 
  |   The overall purpose of the program is to provide entertainment for people. It is a recreation of 

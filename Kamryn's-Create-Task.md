@@ -23,5 +23,7 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 | Term        | Example    |
 | :----:     |    :----:   |
-|   Binary/Hexadecimal  |   ![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)|
+|   Binary/Hexadecimal  |   The overall purpose of the program is to provide entertainment for people. It is a recreation of 
+the trending game Wordle, where people have 6 attempts to guess a 5-letter word. People can use this program when they are bored and looking for a quick, but still engaging and fun challenge.
+|
 

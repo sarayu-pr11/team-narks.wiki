@@ -19,6 +19,8 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 * If the user wins, the program will display an output of a banner that says "Congratulations, you won!" with an upbeat sound effect.
 * If the user loses, the program will display an output of a banner that says "Sorry, you lost." with a somber sound effect.
 
+# Written Response
+
 * 3 a. Provide a written response that does all three of the following: Approx. 150 words (for all subparts of 3a combined) 
 * i. Describes the overall purpose of the program 
         1. The overall purpose of the program is to provide entertainment for people. It is a recreation of 

@@ -23,4 +23,4 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 | Question | Answer |
 | :----:     |    :----:   |
-|     3 a. Provide a written response that does all three of the following: Approx. 150 words (for all subparts of 3a combined)        |             |
+|     3 a. Provide a written response that does all three of the following:<br/> Approx. 150 words (for all subparts of 3a combined)        |             |

@@ -23,12 +23,12 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 * 3 a. Provide a written response that does all three of the following: Approx. 150 words (for all subparts of 3a combined) 
 * i. Describes the overall purpose of the program 
-        1. The overall purpose of the program is to provide entertainment for people. It is a recreation of 
+        *  The overall purpose of the program is to provide entertainment for people. It is a recreation of 
 the trending game Wordle, where people have 6 attempts to guess a 5-letter word. People can use this program when they are bored and looking for a quick, but still engaging and fun challenge.
 * ii. Describes what functionality of the program is demonstrated in the video
-        1. The program contains a variety of different 5-letter words chosen at random, which the user will try to guess. It tells them which of their guessed letters are actually there/in the right spot and which ones are not by checking each tile against the real word. If the user gets the correct word in 6 or less tries, they have won.
-iii. Describes the input and output of the program demonstrated in the video
-The user inputs 5-letter words by clicking the keyboard tiles. If they win the game, there will be an output message letting them know they’ve won, if they lose, there will be a message acknowledging they’ve lost.
+        *  The program contains a variety of different 5-letter words chosen at random, which the user will try to guess. It tells them which of their guessed letters are actually there/in the right spot and which ones are not by checking each tile against the real word. If the user gets the correct word in 6 or less tries, they have won.
+* iii. Describes the input and output of the program demonstrated in the video
+        * The user inputs 5-letter words by clicking the keyboard tiles. If they win the game, there will be an output message letting them know they’ve won, if they lose, there will be a message acknowledging they’ve lost.
 
 
 

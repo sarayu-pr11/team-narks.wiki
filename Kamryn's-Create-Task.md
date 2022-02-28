@@ -24,4 +24,6 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 | Question | Answer |
 | :----:     |    :----:   |
 |     3 a. Provide a written response that does all three of the following:<br/> Approx. 150 words (for all subparts of 3a combined) <br/>i. Describes the overall purpose of the program 
-       |             |
+|    The overall purpose of the program is to provide entertainment for people. It is a<br/> recreation of 
+the trending game Wordle, where people have 6 attempts to guess a 5-letter word. <br/>People can use this program when they are bored and looking for a quick, but still engaging and fun challenge.
+      |

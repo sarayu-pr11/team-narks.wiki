@@ -55,5 +55,82 @@
 ***
 # FIRST DRAFT SUBMISSION:
 * Video:
-* Code:
-* Written Prompts:
+* Code: [Create Task Code ](https://github.com/sarayu-pr11/team-narks/commit/cb4b6fc1b84277353f8a67be44492de83cc2e2c2)
+
+## Written Prompts:
+
+## 3a:
+* This program is intended to test the user’s typing ability, by having the user type out a given phrase, and scoring them based on the time taken and accuracy of their entry. The video demonstrates a randomized quote being provided to the user, and the user typing it to the best of their ability. When they hit enter to check, the program provides the correct score percentage and the error score percentage, and which words they missed.The input of the program is the user entry, as they try to type out the quote provided. The output of the program is the scoring of the user’s ability because it displays the users’ accuracy percentages and words they missed. 
+
+## 3b:
+i Code Segment:
+> _def splitStringsIntoList(quoteString, userString):_
+
+ >  _…_
+
+ >   _# get the global list of words in user string using space as tokenizer_
+ >  _global userList_
+ >  _userList = userString.split(" ")_
+ >  _# User entered string =  Oprah Winfrey : Be thankful for what you have; you'l end up having more._
+ >  _# userString =  ['Oprah', 'Winfrey', ':', 'Be', 'thankful', 'for', 'what', 'you', 'have;', "you'l", 'end', 'up', 'having', 'more.']_
+
+ >  _#assign global variable to the user  string word count_
+ >  _global userCount_
+ >  _userCount = len(userList)_
+
+ >  _#get the minimum of word count between quote provided and User entry_
+ >  _global minWordCount_
+ >  _minWordCount = quoteCount_
+
+ >  _#check if minCount is greater than userCount and if so, assign userCount to minCount_
+ >  _if minWordCount > userCount:_
+  >     _minWordCount = userCount_
+
+ii Code Segment: 
+>_def compareQuoteToUserString():_
+>_…_
+  > _while loopIndex < minWordCount:_
+     >  _if quoteList[loopIndex] == userList[loopIndex]:_
+       >    _correctList.append(userList[loopIndex])_
+     >  _else:_
+        >   _errorScore = errorScore + 1_
+        >   _errorList.append(userList[loopIndex])_
+
+     >  _loopIndex += 1_
+
+The name of the list being used is called “userList”, and the list/array contains the tokenized words from the user typed back entry string, based on the randomized reference quote provided. When the program is executed, the users’ entry string is tokenized into a list (“userList”) of words using space as a delimiter. This list is then compared to the tokenized quote list (“quoteList”). The number of words in the “userList” is dependent on the length of the reference quote string. This word count is used as the exit condition for the loop that compares the individual words in the “userList” and the “quoteList”. Essentially, these new tokenized lists are compared and used to measure the users’ input string correctness. Without these tokenized lists, we would have to parse through the individual characters for the entire input string, and do a character by character comparison.
+
+## 3c
+Code Segment i
+>_def compareQuoteToUserString(userInputString):_
+
+   >_# call procedure to split strings based on space tokens_
+   >_global minCount_
+  > _minCount = splitStringsIntoList(userInputString)_
+
+  > _# loop through quoteSplit list and userSplit list and compare each word in it_
+  > _global correctList_
+  > _global errorList_
+  > _loopIndex = 0_
+  > _errorScore = 0_
+
+  > _while loopIndex < minCount:_
+    >   _if quoteList[loopIndex] == userList[loopIndex]:_
+          > _correctList.append(userList[loopIndex])_
+     >  _else:_
+        >   _print("Error! : ", userList[loopIndex], " : at word# =>", loopIndex)_
+        >   _errorScore = errorScore + 1_
+        >   _errorList.append(userList[loopIndex])_
+
+      > _loopIndex += 1_
+  > _return errorScore_
+
+Code segment ii
+>_userString = getUserInput()_
+>_errorCount = compareQuoteToUserString(userString)_
+
+This procedure loops through the reference quote tokenized word list and through the users’ tokenized word list and compares the word in the respective position for an exact match. Upon match, correct words are collected in one list, and incorrect in another. Another feature of this procedure is that it tracks the error score based on the incorrect words detected. 
+
+The procedure, “compareQuoteToUserString” takes “userInputString” as an input parameter. This parameter contains the user typed entry string. One of the first things “compareQuoteToUserString” does is call the function“splitStringsIntoList(userInputString)” which splits the “userInputString” into its individual words using space as a delimiter. The individual words are stored in another list called “userList”. The “splitStringsIntoList” also tokenizes the reference quote string into its individual words using space as a delimiter. The individual words are stored in “quoteList”. The “splitStringsIntoList” returns the minimum word count between the two tokenized lists. Next, we loop through the two lists until the minimum word count is reached. At each iteration, using the ‘loopIndex’ as the word index in the lists, we compare the words in the ‘quoteList’ and the ‘userList’. This allows us to check for errors on a per word basis in the user string. The matched and unmatched words are stored in separate lists and displayed to the user for feedback. The procedure also calculates the error count to measure user accuracy percentage.
+
+## 3d

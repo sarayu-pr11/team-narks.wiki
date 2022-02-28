@@ -73,13 +73,14 @@ There is an array titled “guessRows” with 6 rows of 5 empty spaces for each 
 
 3 d. Provide a written response that does all three of the following: Approx. 200 words (for all subparts of 3d combined) <br/>
 i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. <br/>
+This procedure only has one function call.
 First call: tileDisplay.append(rowElement) <br/>
 Second call: <br/>
 ii. Describes what condition(s) is being tested by each call to the procedure <br/>
-Condition(s) tested by the first call: <br/>
+Condition(s) tested by the first call: The rows' ids. <br/>
 Condition(s) tested by the second call: <br/>
 iii. Identifies the result of each call <br/>
-Result of the first call: <br/>
+Result of the first call: Adds a new row ID to the display of the tiles<br/>
 Result of the second call: <br/>
 
 

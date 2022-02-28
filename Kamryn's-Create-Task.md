@@ -21,7 +21,9 @@ My create task idea is a recreation of the trending game "Wordle," where users h
 
 #Written Response
 
-| Term        | Example    | Definition    |
+| Question       | Answer    | Definition    |
 | :----:     |    :----:   |    :----:   |
-|   Binary/Hexadecimal  |   ![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)|  Binary is the language used by computers which consists of 0’s and 1’s. Hexadecimal is an alphanumeric system with base 16, using 0-9 and a-f. 
+|  3 a. Provide a written response that does all three of the following: Approx. 150 words (for all subparts of 3a combined) 
+i. Describes the overall purpose of the program 
+ |   ![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)|  Binary is the language used by computers which consists of 0’s and 1’s. Hexadecimal is an alphanumeric system with base 16, using 0-9 and a-f. 
 |   Bit/Nibble/Byte  |   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWmeLKAuYTtIuVN1cYyXJpCN9Cl2Zu3CxtQ5jDdPRHexbHONSUE72QCgsdzBKA9jTe7WE&usqp=CAU)   |  A bit is the smallest unit of binary represented by 0's and 1's. One nibble is equivalent to four bits. One byte is equivalent to eight bits.  |

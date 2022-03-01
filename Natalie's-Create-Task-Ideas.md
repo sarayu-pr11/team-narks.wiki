@@ -57,3 +57,19 @@
       - when the timer runs out and the puzzle isn't finished, then the user loses
 
 ***
+
+
+
+1. The purpose of my program was a memory game. There is a grid of cards and the user is supposed to click two card and if the cards match, the user gets a point. If they are not a match, then the user tries again.
+2. The user clicks on a card, and it shows an image, then the user click another card.If the cards are not a match, then the user tries again.
+3. When the user clicks on a card, it sends a message to the computer to flip over the card, revealing the image.
+4. The code contains an array of the different card images. There are two of each different card.
+5. In the list, are the images of the cards that the user will match. The list contains a French fry card, a pizza, a milkshake, ice-cream, hotdog, and a burger.
+6. The name of the array is cardArray
+7. The array contains image files
+8. Without the list, it would be harder to randomize the cards in the program. It would also be harder to find all the cards. Having a list makes it easier to find each image file.
+9. Iteration is used in my program when the user clicks two cards. If the two cards look the same, then the user gets a point for matching the cards. If the two cards are different, then the user does not get a point and two cards flip back over.
+10. I have a function that is called checkForMatch which checks to see if the first card is the same card. If it is, then it sends a message, alerting the user that they have found a match and the score increases by 1. If the two cards are not a match, then the user is alerted that the cards do not match.
+11. It's an if/else statement that checks to see if the cards the user picks matches.
+12. makes the chard images in the list equal to the variable imgs. It also sets the first matching card cardId[0] and the second card cardId[1]. It then says if cardId[0] is equal to cardId[1], then it alert the user that they have found a match. The score, or cardsWon increases by 1.
+If the cards do not match, the user is alerted that the cards are wrong, and the cards flip back over. The number of clicks increases by one but the score does not change.

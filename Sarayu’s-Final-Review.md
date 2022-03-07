@@ -1,0 +1,3 @@
+What can I do with tech to improve mine or other’s educations?
+
+In my time in CSP, I have learned many important aspects of technology that I didn’t know before. One way that this knew knowledge would help me answer this prompt would be that the ideas we come up with in class for each team’s PBL websites are all so unique, and implementing these ideas on a larger scale would be very beneficial for their learning. By putting these websites into the real world, we can see how they perform and how effective our ideas actually are in real scenarios. 
